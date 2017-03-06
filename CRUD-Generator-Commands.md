@@ -4,6 +4,7 @@
 
 #### Crud command:
 
+**Note: Please use json file.**
 ```
 php artisan crud:generate Posts --fields="title#string; content#text; category#select#options=technology,tips,health" --view-path=admin --controller-namespace=Admin --route-group=admin
 ```
@@ -14,15 +15,15 @@ php artisan crud:generate Posts --fields="title#string; content#text; category#s
 {
    "fields": [
         {
-            "name": "title",
+            "name": "db_column_name_2",
             "type": "string"
         },
         {
-            "name": "content",
+            "name": "db_column_name_3",
             "type": "text"
         },
         {
-            "name": "category",
+            "name": "db_column_name_4",
             "type": "select",
             "options": ["technology", "tips", "health"]
         }
@@ -31,8 +32,13 @@ php artisan crud:generate Posts --fields="title#string; content#text; category#s
 ```
 
 ```
-php artisan crud:generate Posts --fields_from_file="/path/to/fields.json" --view-path=admin --controller-namespace=Admin --route-group=admin
+php artisan crud:generate Name --fields_from_file="/path/to/fields.json" --view-path=admin --controller-namespace=NameSpace --route-group=namespace
 ```
+
+Name => use CammelCase
+NameSpace => Module name without Module. (Ex. Company). use CammelCase
+namespace => Module name without Module. use small letters.
+
 
 Options:
 
