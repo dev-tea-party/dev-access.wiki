@@ -32,12 +32,12 @@ php artisan crud:generate Posts --fields="title#string; content#text; category#s
 ```
 
 ```
-php artisan crud:generate Name --fields_from_file="/path/to/fields.json" --view-path=admin --controller-namespace=NameSpace --route-group=namespace
+php artisan crud:generate Name --fields_from_file="/path/to/fields.json" --pk=primary_key_id --controller-namespace=ModuleName --route-group=modulename
 ```
-
+primary_key_id => table_id_name
 Name => use CamelCase
-NameSpace => Module name without Module. (Ex. Company). use CamelCase
-namespace => Module name without Module. use small letters.
+ModuleName => Module name without Module. (Ex. Company). use Camel Case.
+modulename => Module name without Module. (Ex. company). use small letters.
 
 
 Options:
