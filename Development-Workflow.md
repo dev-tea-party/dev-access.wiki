@@ -1,5 +1,5 @@
 1. Discuss/Decide major goals and plans (Sprint Planning)
-2. Create small issues(tickets) in Github based from trello backlogs
+2. Create small issues(tickets) in Github based from trello backlogs and bugs
 3. Create a branch in the repo using the issue number. Ex. `access-11`
 4. Work on the issue.
 * Only change the code necessary to the issue.
