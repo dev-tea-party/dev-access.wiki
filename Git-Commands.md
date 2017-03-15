@@ -9,4 +9,5 @@
 
 * `git fetch` - download objects and refs from the online repository
 * `git checkout branchname` - switch branches or restore working tree files
+* `git pull --rebase origin master - synchronizes other branches with master. reduces conflicts during merge.
 
