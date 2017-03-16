@@ -7,4 +7,6 @@
 * Do not use paragraph or long sentences as the commit message
 * Simplify commit message as much as possible
 * Do not use symbols in your commit message
+* If you have changes for the previous commit, please use `git reset --hard commithash`, else use 'revert` Where commithash is the hash value of commit you want to go back. Note: Changes made from the latest commit will be removed.
+* If you have changes for the 
 * Again, please commit according to issue
